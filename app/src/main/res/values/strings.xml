@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EcoPrint</string>
+    <string name="print_service_name">EcoPrint (Epson EcoTank)</string>
+</resources>
